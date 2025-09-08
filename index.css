@@ -1,0 +1,82 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+  background: #fdf7ef; /* soft beige */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header Section */
+.header {
+  background: #245e5a; /* deep green */
+  color: white;
+  text-align: center;
+  padding: 2rem;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.header p {
+  font-size: 1.2rem;
+}
+
+/* Categories Section */
+.category {
+  padding: 2rem;
+  background: #ffffff;
+}
+
+.category h2 {
+  color: #fa9e57; /* peach orange */
+  margin-bottom: 1rem;
+}
+
+.category ul {
+  list-style: square;
+  padding-left: 1.5rem;
+}
+
+.category li {
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+/* Featured Section */
+.feature {
+  padding: 2rem;
+  background: #fdf7ef;
+}
+
+.feature h2 {
+  color: #245e5a;
+  margin-bottom: 1rem;
+}
+
+.feature ul {
+  list-style: circle;
+  padding-left: 1.5rem;
+}
+
+.feature li {
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1rem;
+  background: #245e5a;
+  color: white;
+  margin-top: 2rem;
+}
